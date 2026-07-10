@@ -1,0 +1,7 @@
+info:
+  name: mysql
+  type: folder
+  seq: 2
+
+request:
+  auth: inherit

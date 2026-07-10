@@ -1,0 +1,24 @@
+info:
+  name: updateProduct
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: http://localhost:8080/products/6a4d113ad50fe042afbc1de7
+  body:
+    type: json
+    data: |-
+      {
+        "id": "6a4d113ad50fe042afbc1de7",
+        "productName": "Wireless Mouse1",
+        "price": 25.99,
+        "quantity": 150
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

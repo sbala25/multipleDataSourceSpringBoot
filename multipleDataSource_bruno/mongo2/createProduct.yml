@@ -1,0 +1,23 @@
+info:
+  name: createProduct
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8080/products
+  body:
+    type: json
+    data: |-
+      {
+        "productName": "Wireless Mouse",
+        "price": 25.99,
+        "quantity": 150
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

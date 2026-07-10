@@ -1,0 +1,23 @@
+info:
+  name: updateUser
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: http://localhost:8080/users/6a4d0f68d50fe042afbc1de6
+  body:
+    type: json
+    data: |-
+      {
+        "id": "6a4d0f68d50fe042afbc1de6",
+        "name": "Alice Smith1",
+        "email": "alice.smith@example.com"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

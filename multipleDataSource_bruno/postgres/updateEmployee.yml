@@ -1,0 +1,22 @@
+info:
+  name: updateEmployee
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: http://localhost:8080/employees/1
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Bob Jones1",
+        "department": "Information Technology"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
